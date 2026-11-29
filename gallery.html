@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>사진 갤러리 | 송다정 (2606005)</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">송다정 <span>2606005</span></a>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-label="메뉴 열기">☰</button>
+      <nav>
+        <ul id="navMenu" class="nav-list">
+          <li><a href="index.html">자기소개</a></li>
+          <li><a href="gallery.html">사진</a></li>
+          <li><a href="interests.html">관심사</a></li>
+          <li><a href="major.html">학과소개</a></li>
+          <li><a href="signup.html">회원가입</a></li>
+          <li><a href="career.html">하는 일·경력</a></li>
+          <li><a href="timetable.html">시간표</a></li>
+          <li><a href="visitor.html">방명록·추천책</a></li>
+          <li><a href="https://www.hansung.ac.kr" target="_blank" rel="noopener noreferrer" class="external-link">한성대 홈페이지 ↗</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title-box">
+      <h1>일상과 취미 사진첩</h1>
+      <p>카테고리 버튼을 눌러 필터링하거나, 사진을 클릭하면 큰 화면으로 자세히 볼 수 있습니다.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button type="button" class="btn btn-outline filter-btn active" data-category="all">전체 보기 (6)</button>
+      <button type="button" class="btn btn-outline filter-btn" data-category="hobby">독서·취미</button>
+      <button type="button" class="btn btn-outline filter-btn" data-category="sports">야구·운동</button>
+      <button type="button" class="btn btn-outline filter-btn" data-category="campus">캠퍼스·일상</button>
+    </div>
+
+    <section class="gallery-grid">
+      <article class="card gallery-item" data-category="hobby">
+        <div class="gallery-thumb">
+          <img src="images/gallery1.jpg" alt="세계문학 독서 기록" data-label="gallery1.jpg (독서 기록)">
+        </div>
+        <div class="gallery-caption">
+          <span class="badge">독서·취미</span>
+          <h3>인덱스 탭과 함께하는 독서</h3>
+          <p>인상 깊은 문장에 색깔별 인덱스 탭을 붙이며 읽는 고전 문학의 즐거움입니다.</p>
+        </div>
+      </article>
+
+      <article class="card gallery-item" data-category="sports">
+        <div class="gallery-thumb">
+          <img src="images/gallery2.jpg" alt="프로야구 직관 풍경" data-label="gallery2.jpg (야구 직관)">
+        </div>
+        <div class="gallery-caption">
+          <span class="badge badge-orange">야구·운동</span>
+          <h3>한화 이글스 경기 직관</h3>
+          <p>응원가와 함성이 가득한 야구장에서 스트레스를 날리는 주말의 활력소입니다.</p>
+        </div>
+      </article>
+
+      <article class="card gallery-item" data-category="campus">
+        <div class="gallery-thumb">
+          <img src="images/gallery3.jpg" alt="토요일 한성대학교 통학길" data-label="gallery3.jpg (캠퍼스 풍경)">
+        </div>
+        <div class="gallery-caption">
+          <span class="badge">캠퍼스·일상</span>
+          <h3>토요일의 한성대학교 캠퍼스</h3>
+          <p>매주 토요일 수업을 듣기 위해 오가는 캠퍼스의 맑은 하늘과 강의동 풍경입니다.</p>
+        </div>
+      </article>
+
+      <article class="card gallery-item" data-category="hobby">
+        <div class="gallery-thumb">
+          <img src="images/gallery4.jpg" alt="다이어리 꾸미기 문구" data-label="gallery4.jpg (다꾸 기록)">
+        </div>
+        <div class="gallery-caption">
+          <span class="badge">독서·취미</span>
+          <h3>주간 다이어리 꾸미기</h3>
+          <p>좋아하는 펜과 스티커로 한 주의 일정과 독서 감상을 정리하는 시간입니다.</p>
+        </div>
+      </article>
+
+      <article class="card gallery-item" data-category="sports">
+        <div class="gallery-thumb">
+          <img src="images/gallery5.jpg" alt="필라테스 운동 기록" data-label="gallery5.jpg (필라테스)">
+        </div>
+        <div class="gallery-caption">
+          <span class="badge badge-orange">야구·운동</span>
+          <h3>퇴근 후 필라테스</h3>
+          <p>교대 근무 속에서도 바른 자세와 체력을 유지하기 위해 꾸준히 운동하고 있습니다.</p>
+        </div>
+      </article>
+
+      <article class="card gallery-item" data-category="campus">
+        <div class="gallery-thumb">
+          <img src="images/gallery6.jpg" alt="코딩 및 웹 개발 작업 환경" data-label="gallery6.jpg (개발 환경)">
+        </div>
+        <div class="gallery-caption">
+          <span class="badge">캠퍼스·일상</span>
+          <h3>나만의 웹 프로젝트 작업실</h3>
+          <p>HTML, CSS, JavaScript로 아이디어를 직접 화면에 구현해보는 시간입니다.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- 사진 확대 모달 -->
+  <div id="imageModal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <img id="modalImg" src="" alt="확대 이미지">
+      <div class="modal-body">
+        <div>
+          <h3 id="modalTitle">사진 제목</h3>
+          <p id="modalDesc" style="color: var(--text-sub); font-size: 0.92rem; margin-top: 0.25rem;">사진 설명</p>
+        </div>
+        <button type="button" id="modalCloseBtn" class="btn btn-primary">닫기 (ESC)</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2026 송다정 (학번: 2606005) | 한성대학교 AI소프트웨어학과 웹프로그래밍 기말과제</p>
+  </footer>
+</body>
+</html>

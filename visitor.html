@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>방명록·추천책 | 송다정 (2606005)</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">송다정 <span>2606005</span></a>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-label="메뉴 열기">☰</button>
+      <nav>
+        <ul id="navMenu" class="nav-list">
+          <li><a href="index.html">자기소개</a></li>
+          <li><a href="gallery.html">사진</a></li>
+          <li><a href="interests.html">관심사</a></li>
+          <li><a href="major.html">학과소개</a></li>
+          <li><a href="signup.html">회원가입</a></li>
+          <li><a href="career.html">하는 일·경력</a></li>
+          <li><a href="timetable.html">시간표</a></li>
+          <li><a href="visitor.html">방명록·추천책</a></li>
+          <li><a href="https://www.hansung.ac.kr" target="_blank" rel="noopener noreferrer" class="external-link">한성대 홈페이지 ↗</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title-box">
+      <h1>추천 책 & 한줄 방명록 게시판</h1>
+      <p>함께 읽고 싶은 추천 도서와 별점, 또는 따뜻한 응원 방명록을 남겨주세요.</p>
+    </div>
+
+    <section class="card form-card">
+      <form id="visitorForm">
+        <div class="form-group">
+          <label for="guestName" class="field-label">작성자 닉네임 *</label>
+          <input type="text" id="guestName" class="form-control" placeholder="예: 북클럽 메이트 / 한성대 동기" required>
+        </div>
+
+        <div class="form-group">
+          <span class="field-label">작성 유형 선택 *</span>
+          <div class="choice-group">
+            <label><input type="radio" name="postType" value="책 추천" checked> 책 추천 (도서명·평점 포함)</label>
+            <label><input type="radio" name="postType" value="한줄 방명록"> 한줄 방명록</label>
+          </div>
+        </div>
+
+        <!-- '책 추천' 선택 시 표시되는 추천 도서 및 평점 영역 -->
+        <div id="bookFieldsWrap" class="book-input-box">
+          <div class="form-group">
+            <label for="bookTitle" class="field-label">추천 책 제목 및 저자 *</label>
+            <input type="text" id="bookTitle" class="form-control" placeholder="예: 데미안 - 헤르만 헤세" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="bookRating" class="field-label">
+              도서 평점 (1점 ~ 5점) : <span id="ratingStarsDisplay" class="star-text">★★★★★ (5점)</span>
+            </label>
+            <input type="range" id="bookRating" min="1" max="5" step="1" value="5" class="rating-slider">
+            <div class="rating-scale">
+              <span>1점 (아쉬워요)</span>
+              <span>3점 (무난해요)</span>
+              <span>5점 (인생책!)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="postCategory" class="field-label">카테고리 선택 *</label>
+          <select id="postCategory" class="form-control">
+            <option value="세계문학">세계문학</option>
+            <option value="인문·철학">인문·철학</option>
+            <option value="IT·자기계발">IT·자기계발</option>
+            <option value="응원 메시지">응원 메시지</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="postTitle" class="field-label">한줄 요약 제목 *</label>
+          <input type="text" id="postTitle" class="form-control" placeholder="예: 내면의 성장을 다룬 꼭 읽어봐야 할 고전!" required>
+        </div>
+
+        <div class="form-group">
+          <label for="postContent" class="field-label">추천 이유 및 방명록 내용 (최대 150자) *</label>
+          <textarea id="postContent" rows="3" maxlength="150" class="form-control" placeholder="책을 추천하는 이유나 인상 깊었던 구절, 응원 메시지를 적어주세요." required></textarea>
+          <p id="charCount" class="helper-text" style="text-align: right;">0 / 150자</p>
+        </div>
+
+        <div class="form-group">
+          <label style="display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer;">
+            <input type="checkbox" id="agreePublic" required> 작성한 글이 게시판 목록에 표시되는 것에 동의합니다. *
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-accent" style="width: 100%;">등록하기</button>
+      </form>
+    </section>
+
+    <section style="max-width: 680px; margin: 2rem auto 0;">
+      <h2 style="font-size: 1.25rem; color: var(--primary-dark);">등록된 추천 도서 및 방명록</h2>
+      <div id="guestbookList" class="guestbook-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 송다정 (학번: 2606005) | 한성대학교 AI소프트웨어학과 웹프로그래밍 기말과제</p>
+  </footer>
+</body>
+</html>

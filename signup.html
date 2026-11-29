@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>회원가입 | 송다정 (2606005)</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">송다정 <span>2606005</span></a>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-label="메뉴 열기">☰</button>
+      <nav>
+        <ul id="navMenu" class="nav-list">
+          <li><a href="index.html">자기소개</a></li>
+          <li><a href="gallery.html">사진</a></li>
+          <li><a href="interests.html">관심사</a></li>
+          <li><a href="major.html">학과소개</a></li>
+          <li><a href="signup.html">회원가입</a></li>
+          <li><a href="career.html">하는 일·경력</a></li>
+          <li><a href="timetable.html">시간표</a></li>
+          <li><a href="visitor.html">방명록·추천책</a></li>
+          <li><a href="https://www.hansung.ac.kr" target="_blank" rel="noopener noreferrer" class="external-link">한성대 홈페이지 ↗</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title-box">
+      <h1>커뮤니티 회원가입</h1>
+      <p>다양한 HTML5 폼 요소와 JavaScript 실시간 유효성 검사가 적용된 회원가입 페이지입니다.</p>
+    </div>
+
+    <section class="card form-card">
+      <form id="signupForm">
+        <!-- 1. text -->
+        <div class="form-group">
+          <label for="userName" class="field-label">이름 *</label>
+          <input type="text" id="userName" name="userName" class="form-control" placeholder="예: 홍길동" required>
+        </div>
+
+        <!-- 2. text -->
+        <div class="form-group">
+          <label for="userId" class="field-label">아이디 *</label>
+          <input type="text" id="userId" name="userId" class="form-control" placeholder="영문/숫자 조합 아이디 입력" required>
+        </div>
+
+        <!-- 3. password -->
+        <div class="form-group">
+          <label for="userPw" class="field-label">비밀번호 (6자 이상) *</label>
+          <input type="password" id="userPw" name="userPw" class="form-control" placeholder="비밀번호 6자 이상 입력" required>
+        </div>
+
+        <div class="form-group">
+          <label for="userPwConfirm" class="field-label">비밀번호 확인 *</label>
+          <input type="password" id="userPwConfirm" name="userPwConfirm" class="form-control" placeholder="비밀번호 재입력" required>
+          <p id="pwMatchMsg" class="helper-text">비밀번호를 한 번 더 입력해 주세요.</p>
+        </div>
+
+        <!-- 4. email -->
+        <div class="form-group">
+          <label for="userEmail" class="field-label">이메일 주소 *</label>
+          <input type="email" id="userEmail" name="userEmail" class="form-control" placeholder="example@hansung.ac.kr" required>
+        </div>
+
+        <!-- 5. date -->
+        <div class="form-group">
+          <label for="userBirth" class="field-label">생년월일 *</label>
+          <input type="date" id="userBirth" name="userBirth" class="form-control" value="2000-01-01" required>
+        </div>
+
+        <!-- 6. radio -->
+        <div class="form-group">
+          <span class="field-label">회원 구분 (Radio 선택) *</span>
+          <div class="choice-group">
+            <label><input type="radio" name="memberType" value="한성대 학우" checked> 한성대 학우</label>
+            <label><input type="radio" name="memberType" value="직장 동료·지인"> 직장 동료·지인</label>
+            <label><input type="radio" name="memberType" value="일반 방문자"> 일반 방문자</label>
+          </div>
+        </div>
+
+        <!-- 7. checkbox -->
+        <div class="form-group">
+          <span class="field-label">공통 관심 분야 (Checkbox 복수 선택) *</span>
+          <div class="choice-group">
+            <label><input type="checkbox" name="userInterest" value="웹·AI 개발" checked> 웹·AI 개발</label>
+            <label><input type="checkbox" name="userInterest" value="세계문학·독서"> 세계문학·독서</label>
+            <label><input type="checkbox" name="userInterest" value="프로야구 응원"> 프로야구 응원</label>
+            <label><input type="checkbox" name="userInterest" value="필라테스·건강"> 필라테스·건강</label>
+          </div>
+        </div>
+
+        <!-- 8. select -->
+        <div class="form-group">
+          <label for="joinPath" class="field-label">방문 경로 (Select 선택)</label>
+          <select id="joinPath" name="joinPath" class="form-control">
+            <option value="한성대학교 수업/과제">한성대학교 수업/과제</option>
+            <option value="GitHub 포트폴리오">GitHub 포트폴리오</option>
+            <option value="직장/동료 추천">직장/동료 추천</option>
+            <option value="기타 검색">기타 검색</option>
+          </select>
+          <p id="pathMsg" class="helper-text">한성대학교 AI소프트웨어학과 학우님, 방문해 주셔서 감사합니다!</p>
+        </div>
+
+        <!-- 9. textarea -->
+        <div class="form-group">
+          <label for="userBio" class="field-label">가입 인사 한마디 (Textarea)</label>
+          <textarea id="userBio" name="userBio" rows="3" class="form-control" placeholder="간단한 자기소개나 인사를 남겨주세요."></textarea>
+        </div>
+
+        <div style="display: flex; gap: 0.6rem; margin-top: 1.4rem;">
+          <button type="submit" class="btn btn-primary" style="flex: 1;">회원가입 완료</button>
+          <button type="reset" class="btn btn-outline">다시 작성</button>
+        </div>
+      </form>
+
+      <div id="signupResult" class="result-box"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 송다정 (학번: 2606005) | 한성대학교 AI소프트웨어학과 웹프로그래밍 기말과제</p>
+  </footer>
+</body>
+</html>

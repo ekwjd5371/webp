@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>토요일 시간표 | 송다정 (2606005)</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">송다정 <span>2606005</span></a>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-label="메뉴 열기">☰</button>
+      <nav>
+        <ul id="navMenu" class="nav-list">
+          <li><a href="index.html">자기소개</a></li>
+          <li><a href="gallery.html">사진</a></li>
+          <li><a href="interests.html">관심사</a></li>
+          <li><a href="major.html">학과소개</a></li>
+          <li><a href="signup.html">회원가입</a></li>
+          <li><a href="career.html">하는 일·경력</a></li>
+          <li><a href="timetable.html">시간표</a></li>
+          <li><a href="visitor.html">방명록·추천책</a></li>
+          <li><a href="https://www.hansung.ac.kr" target="_blank" rel="noopener noreferrer" class="external-link">한성대 홈페이지 ↗</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title-box">
+      <h1>2026학년도 토요일 수업 시간표</h1>
+      <p>한성대학교 AI소프트웨어학과 주말반 시간표입니다. 과목 행에 마우스를 올리면 상세 설명이 표시됩니다.</p>
+    </div>
+
+    <section class="card">
+      <div class="table-wrap">
+        <table class="timetable" id="saturdayTimetable">
+          <thead>
+            <tr>
+              <th>교시</th>
+              <th>수업 시간</th>
+              <th>과목명</th>
+              <th>이수 구분</th>
+              <th>강의실</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="subject-row" data-subject="웹프로그래밍" data-info="HTML5, CSS3, JavaScript를 활용하여 반응형 멀티페이지 웹사이트를 직접 구축하고 GitHub Pages에 배포하는 실습 과목입니다.">
+              <td>1 ~ 2교시</td>
+              <td>09:00 ~ 10:50</td>
+              <td><strong>웹프로그래밍</strong></td>
+              <td><span class="badge">전공필수</span></td>
+              <td>공학관 실습실 A</td>
+            </tr>
+            <tr class="subject-row" data-subject="파이썬프로그래밍" data-info="파이썬 기본 문법부터 자료구조, 함수, 모듈화를 익히고 실생활 문제 해결 프로젝트를 구현합니다.">
+              <td>3 ~ 4교시</td>
+              <td>11:00 ~ 12:50</td>
+              <td><strong>파이썬프로그래밍</strong></td>
+              <td><span class="badge">전공기초</span></td>
+              <td>공학관 실습실 A</td>
+            </tr>
+            <tr class="lunch-row">
+              <td>점심시간</td>
+              <td>12:50 ~ 13:50</td>
+              <td colspan="3">점심 식사 및 동기들과의 휴식 시간</td>
+            </tr>
+            <tr class="subject-row" data-subject="데이터베이스기초" data-info="관계형 데이터베이스(RDBMS) 모델링, 정규화 및 SQL 쿼리 작성법을 학습합니다.">
+              <td>5 ~ 6교시</td>
+              <td>13:50 ~ 15:40</td>
+              <td><strong>데이터베이스기초</strong></td>
+              <td><span class="badge">전공선택</span></td>
+              <td>탐구관 강의실 B</td>
+            </tr>
+            <tr class="subject-row" data-subject="인공지능개론" data-info="인공지능의 역사와 탐색 알고리즘, 머신러닝 및 딥러닝의 핵심 개념을 이해합니다.">
+              <td>7 ~ 8교시</td>
+              <td>15:50 ~ 17:40</td>
+              <td><strong>인공지능개론</strong></td>
+              <td><span class="badge badge-orange">전공핵심</span></td>
+              <td>탐구관 강의실 B</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="classDetailBox" class="detail-banner">
+        <strong>[안내]</strong> 위 시간표의 과목 줄에 마우스를 올리면 해당 과목의 학습 내용을 확인할 수 있습니다.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 송다정 (학번: 2606005) | 한성대학교 AI소프트웨어학과 웹프로그래밍 기말과제</p>
+  </footer>
+</body>
+</html>
