@@ -270,12 +270,12 @@ document.addEventListener('DOMContentLoaded', function () {
         id: 'sample-1',
         name: '북클럽 메이트',
         type: '책 추천',
-        bookTitle: '데미안 - 헤르만 헤세',
-        rating: 5,
-        title: '인생의 전환점마다 다시 읽게 되는 고전',
+        bookTitle: '브람스를 좋아하세요 - 프랑수아즈 사강',
+        rating: 4,
+        title: '도파민 잔뜩 나오는 고전',
         category: '세계문학',
-        content: '새는 알에서 나오려고 투쟁한다. 북클럽에서 같이 이야기 나눴던 구절이 오래 남네요!',
-        date: '2026-11-20',
+        content: '브람스를 좋아하세요?의 의미를 다시 생각하게 하는 소설. 순수 도파민 충족 가능',
+        date: '2026-6-24',
         isSample: true
       },
       {

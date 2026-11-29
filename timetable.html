@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>토요일 시간표 | 송다정 (2606005)</title>
+  <title>토요일 통학러의 일정 | 송다정 (2606005)</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
@@ -30,8 +30,8 @@
 
   <main class="container">
     <div class="page-title-box">
-      <h1>2026학년도 토요일 수업 시간표</h1>
-      <p>한성대학교 AI소프트웨어학과 주말반 시간표입니다. 과목 행에 마우스를 올리면 상세 설명이 표시됩니다.</p>
+      <h1>토요일 통학러의 얼레벌레 일정표</h1>
+      <p>주말에도 쉬지 못하고 세종에서 서울까지 움직이는 통학러의 리얼 24시입니다. 각 일정에 마우스를 올려보세요!</p>
     </div>
 
     <section class="card">
@@ -39,53 +39,77 @@
         <table class="timetable" id="saturdayTimetable">
           <thead>
             <tr>
-              <th>교시</th>
-              <th>수업 시간</th>
-              <th>과목명</th>
-              <th>이수 구분</th>
-              <th>강의실</th>
+              <th>시간</th>
+              <th>일정</th>
+              <th>비고 (마음의 소리)</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="subject-row" data-subject="웹프로그래밍" data-info="HTML5, CSS3, JavaScript를 활용하여 반응형 멀티페이지 웹사이트를 직접 구축하고 GitHub Pages에 배포하는 실습 과목입니다.">
-              <td>1 ~ 2교시</td>
-              <td>09:00 ~ 10:50</td>
-              <td><strong>웹프로그래밍</strong></td>
-              <td><span class="badge">전공필수</span></td>
-              <td>공학관 실습실 A</td>
+            <tr class="subject-row" data-subject="06:00 기상" data-info="알람 소리와 사투를 벌이며 토요일 통학 여정을 시작하는 시간입니다.">
+              <td><strong>06:00</strong></td>
+              <td>허겁지겁 눈 뜨기</td>
+              <td>씻을까 말까 진지하게 고민</td>
             </tr>
-            <tr class="subject-row" data-subject="파이썬프로그래밍" data-info="파이썬 기본 문법부터 자료구조, 함수, 모듈화를 익히고 실생활 문제 해결 프로젝트를 구현합니다.">
-              <td>3 ~ 4교시</td>
-              <td>11:00 ~ 12:50</td>
-              <td><strong>파이썬프로그래밍</strong></td>
-              <td><span class="badge">전공기초</span></td>
-              <td>공학관 실습실 A</td>
+            <tr class="subject-row" data-subject="07:00 세종 출발" data-info="세종 집에서 KTX·SRT를 타기 위해 오송역으로 부지런히 이동합니다.">
+              <td><strong>07:00</strong></td>
+              <td>세종에서 출발 (오송역)</td>
+              <td>버스나 차 타고 가용</td>
             </tr>
-            <tr class="lunch-row">
-              <td>점심시간</td>
-              <td>12:50 ~ 13:50</td>
-              <td colspan="3">점심 식사 및 동기들과의 휴식 시간</td>
+            <tr class="subject-row" data-subject="08:00 오송역 출발" data-info="기차에 몸을 싣고 서울역으로 올라가는 길, 부족한 잠을 보충합니다.">
+              <td><strong>08:00</strong></td>
+              <td>오송역 출발</td>
+              <td>영혼은 아직 집 이불 속에 있음</td>
             </tr>
-            <tr class="subject-row" data-subject="데이터베이스기초" data-info="관계형 데이터베이스(RDBMS) 모델링, 정규화 및 SQL 쿼리 작성법을 학습합니다.">
-              <td>5 ~ 6교시</td>
-              <td>13:50 ~ 15:40</td>
-              <td><strong>데이터베이스기초</strong></td>
-              <td><span class="badge">전공선택</span></td>
-              <td>탐구관 강의실 B</td>
+            <tr class="subject-row" data-subject="09:10 서울역 도착" data-info="서울역에 내려 지하철 1호선으로 환승해 한성대학교로 향합니다.">
+              <td><strong>09:10</strong></td>
+              <td>서울역 도착</td>
+              <td>집이 엄청나게 가고싶음</td>
             </tr>
-            <tr class="subject-row" data-subject="인공지능개론" data-info="인공지능의 역사와 탐색 알고리즘, 머신러닝 및 딥러닝의 핵심 개념을 이해합니다.">
-              <td>7 ~ 8교시</td>
-              <td>15:50 ~ 17:40</td>
-              <td><strong>인공지능개론</strong></td>
-              <td><span class="badge badge-orange">전공핵심</span></td>
-              <td>탐구관 강의실 B</td>
+            <tr class="subject-row" data-subject="10:00 오전 수업" data-info="한성대학교 AI소프트웨어학과 전공 수업을 집중해서 듣는 오전 시간입니다.">
+              <td><strong>10:00</strong></td>
+              <td>학교 도착 후 수업...</td>
+              <td>우울해서 집 가고싶음</td>
+            </tr>
+            <tr class="subject-row" data-subject="12:00 점심 및 공강" data-info="맛있는 점심 식사로 당을 충전하고 3시간 공강 동안 과제와 복습을 챙깁니다.">
+              <td><strong>12:00</strong></td>
+              <td>점심 식사 (공강 3시간 버텨야..)</td>
+              <td>오늘 점심은 뭐 먹지 이게 제일 중요함</td>
+            </tr>
+            <tr class="subject-row" data-subject="15:00 오후 수업" data-info="졸음과 싸우며 실습과 강의를 마무리하는 토요일 마지막 수업 시간입니다.">
+              <td><strong>15:00</strong></td>
+              <td>오후 수업 버티기</td>
+              <td>집이 눈 앞에 아른거림</td>
+            </tr>
+            <tr class="subject-row" data-subject="16:00 하교 시작" data-info="드디어 모든 수업 종료! 가벼운 발걸음으로 서울역을 향해 출발합니다.">
+              <td><strong>16:00</strong></td>
+              <td>서울역으로 출발</td>
+              <td>집 갈 생각에 기쁨</td>
+            </tr>
+            <tr class="subject-row" data-subject="17:00 하행 기차 탑승" data-info="서울역에서 다시 오송역행 기차를 타고 내려가는 길입니다.">
+              <td><strong>17:00</strong></td>
+              <td>오송역으로 출발</td>
+              <td>이제 집 가는 것도 지침</td>
+            </tr>
+            <tr class="subject-row" data-subject="18:00 오송역 도착 후 이동" data-info="오송역에서 세종 집까지 마지막 관문을 돌파하는 시간입니다.">
+              <td><strong>18:00</strong></td>
+              <td>집으로 출발</td>
+              <td>하루가 너무 고됨..</td>
+            </tr>
+            <tr class="subject-row" data-subject="19:00 귀가 완료" data-info="왕복 장거리 통학 대장정 끝! 하지만 밀린 과제와 복습이 기다리고 있습니다.">
+              <td><strong>19:00</strong></td>
+              <td>집 도착!!!</td>
+              <td>근데 할게 산더미..힝</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <div id="classDetailBox" class="detail-banner">
-        <strong>[안내]</strong> 위 시간표의 과목 줄에 마우스를 올리면 해당 과목의 학습 내용을 확인할 수 있습니다.
+        <strong>[안내]</strong> 위 시간표의 각 일정 줄에 마우스를 올리면 시간대별 상세 코멘트를 볼 수 있습니다.
+      </div>
+
+      <div style="text-align: center; margin-top: 1.5rem;">
+        <a href="index.html" class="btn btn-outline">메인 프로필 페이지로 돌아가기</a>
       </div>
     </section>
   </main>
